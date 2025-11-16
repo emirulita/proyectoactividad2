@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Visitas Médicas</h1>
+
+{% for row in rows %}
+    <h2>ID Paciente: {{ row.id_paciente }}</h2>
+    <h3>Nombre: {{ row.nombre }}</h3>
+    <h3>Apellido: {{ row.apellido }}</h3>
+    <h3>DNI: {{ row.dni }}</h3>
+    <h3>ID Visita: {{ row.id_visita }}</h3>
+    <h3>Fecha: {{ row.fecha }}</h3>
+    <h3>Motivo: {{ row.motivo }}</h3>
+    <img src="{{ url_for('static', filename='imagenes/' + row.imagenes) }}" alt="imagen">
+{% endfor %}
+
+</body>
+</html>

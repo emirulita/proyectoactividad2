@@ -1,0 +1,27 @@
+
+.imagen{
+    display: flex;
+    flex-direction: row;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}
+
+.centrar{
+    text-align: center;
+}
+h1 {
+    text-align: left;
+     color: rgb(255, 0, 242);
+}
+h2  {
+    text-align: left;
+     color: rgb(0, 128, 255);
+}
+h3 {
+    text-align: left;
+     color: rgb(0, 128, 255);
+
+}    
